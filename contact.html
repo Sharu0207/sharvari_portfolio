@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Me</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="portfolio.css">
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+
+    <div class="logo">Sharvari Tilekar</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact Me</a>
+    </nav>
+
+</header>
+
+<!-- Contact Section -->
+<section class="contact-page">
+
+    <div class="contact-container">
+
+        <h1>Contact Me</h1>
+
+        <p class="contact-text">
+            Feel free to contact me for projects, collaborations,
+            or any opportunities related to web development and technology.
+        </p>
+
+        <!-- Contact Form -->
+        <form action="http://localhost:3000/contact" method="POST">
+
+            <input type="text"
+                   name="name"
+                   placeholder="Enter Your Name"
+                   required>
+
+            <input type="email"
+                   name="email"
+                   placeholder="Enter Your Email"
+                   required>
+
+            <textarea name="message"
+                      placeholder="Enter Your Message"
+                      rows="6"
+                      required></textarea>
+
+            <button type="submit" class="btn dark">
+                Send Message
+            </button>
+
+        </form>
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+
+            <p><strong>Email:</strong> sharvaritilekar55@gmail.com</p>
+
+            <p><strong>Phone:</strong> +91 9373718061</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+</html> 
